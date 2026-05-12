@@ -19,6 +19,9 @@ int main() {
         clear_background(window);
 
         draw_grid(window, SIZE_X, SIZE_Y);
+
+        draw_X(window, SIZE_X, SIZE_Y, FIVE);
+        draw_O(window, SIZE_X, SIZE_Y, SIX);
         window.display();
     }
 
