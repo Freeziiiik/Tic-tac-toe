@@ -14,11 +14,11 @@ typedef enum {
     NINE
 } position;
 
-void clear_background(sf::RenderWindow& window);
+void clearBackground(sf::RenderWindow& window);
 
-void draw_grid(sf::RenderWindow& window, int size_x, int size_y);
+void drawGrid(sf::RenderWindow& window, int sizeX, int sizeY);
 
-void draw_X(sf::RenderWindow& window, int window_size_x, int window_size_y, position cell);
+void drawX(sf::RenderWindow& window, int windowSizeX, int windowSizeY, position cell);
 
-void draw_O(sf::RenderWindow& window, int window_size_x, int window_size_y, position cell);
+void drawO(sf::RenderWindow& window, int windowSizeX, int windowSizeY, position cell);
 

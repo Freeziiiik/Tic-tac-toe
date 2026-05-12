@@ -5,6 +5,8 @@
 #define SIZE_Y 600
 
 int main() {
+
+
     sf::RenderWindow window(sf::VideoMode(SIZE_X, SIZE_Y), "Grid Test");
 
     while (window.isOpen())
@@ -16,12 +18,12 @@ int main() {
                 window.close();
         }
 
-        clear_background(window);
+        clearBackground(window);
 
-        draw_grid(window, SIZE_X, SIZE_Y);
+        drawGrid(window, SIZE_X, SIZE_Y);
 
-        draw_X(window, SIZE_X, SIZE_Y, FIVE);
-        draw_O(window, SIZE_X, SIZE_Y, SIX);
+        drawX(window, SIZE_X, SIZE_Y, FIVE);
+        drawO(window, SIZE_X, SIZE_Y, SIX);
         window.display();
     }
 
