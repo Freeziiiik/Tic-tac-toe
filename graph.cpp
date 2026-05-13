@@ -1,6 +1,5 @@
 #include "graph.h"
 
-int scale = 3;
 sf::Color backgroundColor(217, 242, 208);
 sf::Color gridColor(112, 153, 126);
 sf::Color Xcolor(128, 24, 24);
@@ -61,15 +60,19 @@ void drawX(sf::RenderWindow& window, int windowSizeX, int windowSizeY, position 
         break;
     case THREE:
         pos = sf::Vector2f(centerX + (57 * scale), centerY - (57 * scale));
+        break;
     case FOUR:
         pos = sf::Vector2f(centerX - (57 * scale), centerY);
         break;
     case FIVE:
         pos = sf::Vector2f(centerX, centerY);
+        break;
     case SIX:
         pos = sf::Vector2f(centerX + (57 * scale), centerY);
+        break;
     case SEVEN:
         pos = sf::Vector2f(centerX - (57 * scale), centerY + (57 * scale));
+        break;
     case EIGHT:
         pos = sf::Vector2f(centerX, centerY + (57 * scale));
         break;
@@ -135,3 +138,4 @@ void drawO(sf::RenderWindow& window, int windowSizeX, int windowSizeY, position 
     circle.setPosition(pos);
     window.draw(circle);
 }
+

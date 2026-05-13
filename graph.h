@@ -2,6 +2,8 @@
 
 #include <SFML/Graphics.hpp>
 
+const int scale = 3; 
+
 typedef enum {
     ONE,
     TWO,

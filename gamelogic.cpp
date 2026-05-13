@@ -38,7 +38,7 @@ void move(int board[N][N]) {
     for(int i = 0; i < N; i++) {
         for(int j = 0; j < N; j++) {
             if(board[i][j] == 0) {
-                board[i][j] == 2;
+                board[i][j] = 2;
                 if(checkWin(board, 2)) return;
                 board[i][j] = 0;
             }
@@ -53,6 +53,7 @@ void move(int board[N][N]) {
                     board[i][j] = 2;
                     return;
                 }
+                board[i][j] = 0;
             }
         }
     }
@@ -62,29 +63,25 @@ void move(int board[N][N]) {
         return;
     }
 
-    int LRUD[4][2] = {{0, 1}, {1, 0}, {2, 1}, {1, 2}};
-    for(int g = 0; g < N; g++) {
-        int i = LRUD[g][0];
-        int j = LRUD[g][1];
-
-        if(board[i][j] == 0) {
-            board[i][j] == 2;
-            return;
-        }
-    }
-
     int angles[4][2] = {{0, 0}, {2, 0}, {2, 2}, {0, 2}};
     for(int g = 0; g < 4; g++) {
         int i = angles[g][0];
         int j = angles[g][1];
 
         if(board[i][j] == 0) {
-            board[i][j] == 2;
+            board[i][j] = 2;
             return;
         }
     }
 
+    int LRUD[4][2] = {{0, 1}, {1, 0}, {2, 1}, {1, 2}};
+    for(int g = 0; g < N; g++) {
+        int i = LRUD[g][0];
+        int j = LRUD[g][1];
 
-
+        if(board[i][j] == 0) {
+            board[i][j] = 2;
+            return;
+        }
+    }
 }
-
