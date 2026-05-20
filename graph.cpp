@@ -4,6 +4,8 @@ sf::Color backgroundColor(217, 242, 208);
 sf::Color gridColor(112, 153, 126);
 sf::Color Xcolor(128, 24, 24);
 sf::Color Ocolor(60, 136, 163);
+sf::Color menuColor(201, 224, 193);
+
 
 
 void clearBackground(sf::RenderWindow& window) {
@@ -137,5 +139,87 @@ void drawO(sf::RenderWindow& window, int windowSizeX, int windowSizeY, position 
     
     circle.setPosition(pos);
     window.draw(circle);
+}
+
+void drawMenu(sf::RenderWindow& window, int windowSizeX, int windowSizeY, const char* texthead, int winPlayer) {
+    sf::Color txtColor;
+    sf::Color txtUnderCololr(95, 130, 107);
+    switch (winPlayer) {
+        case 1:
+            txtColor = Xcolor;
+            break;
+        case 2:
+            txtColor = Ocolor;
+            break;
+        default:
+            txtColor = gridColor;
+            break;
+    }
+
+    int centerX = windowSizeX / 2; int centerY = windowSizeY / 2;
+
+    int sizeX = windowSizeX - (100 * scale);
+    int sizeY = windowSizeY / 4;
+    sf::RectangleShape menu(sf::Vector2f(sizeX, sizeY));
+    menu.setOutlineColor(gridColor);
+    menu.setFillColor(menuColor);
+    menu.setOutlineThickness(5);
+    menu.setOrigin(sizeX / 2, sizeY / 2);
+    menu.setPosition(centerX, centerY + 320);
+
+    sf::Font font;
+    font.loadFromFile("arialmt.ttf");
+
+    sf::Text textMain;
+    textMain.setFont(font);
+    textMain.setString(texthead);
+    textMain.setCharacterSize(75);
+    textMain.setFillColor(txtColor);
+    sf::Rect rect = textMain.getGlobalBounds();
+    float width = rect.width;
+    float height = rect.height;
+    textMain.setOrigin(width / 2, height / 2);
+    textMain.setPosition(centerX , centerY + 220);
+    
+
+    sf::Text choiceText;
+    choiceText.setFont(font);
+    choiceText.setString("To restat, press Enter");
+    choiceText.setCharacterSize(35);
+    choiceText.setFillColor(txtUnderCololr);
+    choiceText.setPosition(centerX - 60 * scale, centerY + 280);
+
+    sf::Text choiceText2;
+    choiceText2.setFont(font);
+    choiceText2.setString("To exit, close game window");
+    choiceText2.setCharacterSize(35);
+    choiceText2.setFillColor(txtUnderCololr);
+    choiceText2.setPosition(centerX - 75 * scale, centerY + 320);
+
+    window.draw(menu);
+    window.draw(textMain);
+    window.draw(choiceText);
+    window.draw(choiceText2);
+
+}
+
+void drawScore(sf::RenderWindow& window, int windowSizeX, int windowSizeY, int score) {
+    sf::Font font;
+    font.loadFromFile("arialmt.ttf");
+    sf::Color txtColor(95, 130, 107);
+
+    sf::Text textScore;
+    textScore.setFont(font);
+    textScore.setFillColor(txtColor);
+    textScore.setCharacterSize(50);
+
+    sf::Rect rect = textScore.getGlobalBounds();
+    float width = rect.width;
+    float height = rect.height;
+    textScore.setOrigin(width / 2, height / 2);
+    textScore.setString("Looses: " + std::to_string(score));
+    textScore.setPosition(windowSizeX / 2 + 135, windowSizeY / 2 - 390);
+    
+    window.draw(textScore);
 }
 

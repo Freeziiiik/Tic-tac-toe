@@ -17,10 +17,8 @@ typedef enum {
 } position;
 
 void clearBackground(sf::RenderWindow& window);
-
 void drawGrid(sf::RenderWindow& window, int sizeX, int sizeY);
-
 void drawX(sf::RenderWindow& window, int windowSizeX, int windowSizeY, position cell);
-
 void drawO(sf::RenderWindow& window, int windowSizeX, int windowSizeY, position cell);
-
+void drawMenu(sf::RenderWindow& window, int windowSizeX, int windowSizeY, const char* texthead, int winPlayer);
+void drawScore(sf::RenderWindow& window, int windowSizeX, int windowSizeY, int score);
