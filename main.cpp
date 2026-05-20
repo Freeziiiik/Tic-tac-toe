@@ -7,7 +7,6 @@
 #define SIZE_X 900
 #define SIZE_Y 900
 
-// массив из "позиций"
 position rowCol(int row, int col) {
     position arr[3][3] = {{ONE, TWO, THREE},
                           {FOUR, FIVE, SIX},
@@ -23,7 +22,6 @@ int main() {
     init(board);
     move(board);
 
-    // читаем файл и записываем значение в переменную
     int lose = 0;
     FILE* f = fopen("stat.txt", "r");
     if(f) {
@@ -52,9 +50,6 @@ int main() {
                 winText = "";
             }
             
-            // обработка левого клика мыши 
-            // взятие координат
-            // установка фигуры в зависимости от них
             if(!isGameOver && isPlayersTurn && event.type == sf::Event::MouseButtonPressed) {
                 if(event.mouseButton.button == sf::Mouse::Left) {
                     int mouseX = event.mouseButton.x;
@@ -103,8 +98,6 @@ int main() {
                 isGameOver = true;
                 winPlayer = 1;
 
-                // открытие файла для записи
-                // запись переменной в файл
                 lose++;
                 FILE* f2 = fopen("stat.txt", "w");
                 if(f2) {
