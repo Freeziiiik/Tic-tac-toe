@@ -1,4 +1,4 @@
-#include "graph.h"
+#include "graphics.h"
 
 sf::Color backgroundColor(217, 242, 208);
 sf::Color gridColor(112, 153, 126);
@@ -168,7 +168,7 @@ void drawMenu(sf::RenderWindow& window, int windowSizeX, int windowSizeY, const 
     menu.setPosition(centerX, centerY + 320);
 
     sf::Font font;
-    font.loadFromFile("arialmt.ttf");
+    font.loadFromFile("assets/arialmt.ttf");
 
     sf::Text textMain;
     textMain.setFont(font);
@@ -205,7 +205,7 @@ void drawMenu(sf::RenderWindow& window, int windowSizeX, int windowSizeY, const 
 
 void drawScore(sf::RenderWindow& window, int windowSizeX, int windowSizeY, int score) {
     sf::Font font;
-    font.loadFromFile("arialmt.ttf");
+    font.loadFromFile("assets/arialmt.ttf");
     sf::Color txtColor(95, 130, 107);
 
     sf::Text textScore;
