@@ -16,7 +16,7 @@ position rowCol(int row, int col) {
 }
 
 int main() {
-    sf::RenderWindow window(sf::VideoMode(SIZE_X, SIZE_Y), "Grid Test");
+    sf::RenderWindow window(sf::VideoMode(SIZE_X, SIZE_Y), "Tic Tac Toe");
 
     int board[N][N];
     init(board);
