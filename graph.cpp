@@ -223,3 +223,22 @@ void drawScore(sf::RenderWindow& window, int windowSizeX, int windowSizeY, int s
     window.draw(textScore);
 }
 
+void rects(sf::RenderWindow& window, int posX, int posY) {
+    sf::RectangleShape rect(sf::Vector2f(5, 5));
+    rect.setPosition(posX, posY);
+    rect.setFillColor(sf::Color(105, 105, 105, 25));
+    window.draw(rect);
+}
+void blur(sf::RenderWindow& window, int windowSizeX, int windowSizeY) {
+    sf::RectangleShape rect(sf::Vector2f(windowSizeX, windowSizeY));
+    rect.setFillColor(sf::Color(112, 112, 112, 128));
+    window.draw(rect);
+    for(int i = 0; i < windowSizeX; i += 10) {
+        for(int j = 0; j < windowSizeY; j += 10) {
+            rects(window, i, j);
+        }
+    }
+
+    
+}
+

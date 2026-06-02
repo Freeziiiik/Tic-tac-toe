@@ -127,7 +127,12 @@ int main() {
             }
         }
 
-        if(isGameOver) drawMenu(window, SIZE_X, SIZE_Y, winText.c_str(), winPlayer);
+        if(isGameOver) {
+            blur(window, SIZE_X, SIZE_Y);
+            drawScore(window, SIZE_X, SIZE_Y, lose);
+            drawMenu(window, SIZE_X, SIZE_Y, winText.c_str(), winPlayer);  
+        } 
+        
         
 
         window.display();

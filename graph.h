@@ -22,3 +22,5 @@ void drawX(sf::RenderWindow& window, int windowSizeX, int windowSizeY, position 
 void drawO(sf::RenderWindow& window, int windowSizeX, int windowSizeY, position cell);
 void drawMenu(sf::RenderWindow& window, int windowSizeX, int windowSizeY, const char* texthead, int winPlayer);
 void drawScore(sf::RenderWindow& window, int windowSizeX, int windowSizeY, int score);
+void rects(sf::RenderWindow& window, int posX, int posY);
+void blur(sf::RenderWindow& window, int windowSizeX, int windowSizeY);
