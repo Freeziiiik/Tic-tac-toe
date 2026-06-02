@@ -13,10 +13,11 @@
 
 > *Сборка точно возможна на Unix-подобных системах с ядром на базе Linux*
 > *(На других ОС не тестировал :D )*
+>
 > *!!! Если что-то не работает, прочтите весь [перечень зависимостей](docs/dependences.md)! Возможно, у вас чего-то не хватает*
 
 ```bash
-$ git clone ...
+$ git clone https://github.com/Freeziiiik/Tic-tac-toe.git
 $ cd tictactoe
 $ make game
 $ ./game
@@ -25,7 +26,7 @@ $ ./game
 #### или
 
 ```bash
-$ git clone ... && cd tictactoe && make game && ./game
+$ git clone https://github.com/Freeziiiik/Tic-tac-toe.git && cd tictactoe && make game && ./game
 ```
 
 ### Если не работает Makefile (всякое бывает)
