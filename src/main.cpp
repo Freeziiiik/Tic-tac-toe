@@ -1,5 +1,5 @@
 #include <SFML/Graphics.hpp>
-#include "graph.h"
+#include "graphics.h"
 #include "gamelogic.h"
 #include <iostream>
 #include <cstring>
