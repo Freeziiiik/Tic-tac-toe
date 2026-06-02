@@ -1,0 +1,14 @@
+main
+main.exe
+*.exe
+*.out
+
+*.o
+*.obj
+
+.vscode/
+.idea/
+bin/
+
+.DS_Strore
+Thumbs.db
